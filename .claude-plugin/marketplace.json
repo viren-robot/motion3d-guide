@@ -1,0 +1,16 @@
+{
+  "name": "motion3d-guide",
+  "owner": {
+    "name": "viren-robot"
+  },
+  "metadata": {
+    "description": "Documentation-only plugin for planning motion3d 3D videos."
+  },
+  "plugins": [
+    {
+      "name": "motion3d-guide",
+      "source": "./",
+      "description": "Plans 3D videos for the motion3d renderer. Documentation only."
+    }
+  ]
+}
